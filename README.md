@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 11 Bước Phân Định (Ignatian Discernment)
 
-## Getting Started
+Website nghiên cứu học thuật tập trung về đề tài phân định I-Nhã (Ignatian Discernment) và quy trình 11 bước ra quyết định theo truyền thống Linh Thao (Spiritual Exercises) của Thánh I-Nhã Loyola. Được thiết kế theo phong cách Học thuật Minimalist chuyên sâu.
 
-First, run the development server:
+## Tổng Quan Dự Án
+
+Trang web này ghi chép những bài nghiên cứu làm nền tảng ứng dụng nghệ thuật phân định vào đời sống hiện đại, bao gồm giải quyết khủng hoảng quyết định, lựa chọn nghề nghiệp và định hướng hành trình nội tâm căn tính. Giao diện được thiết kế để tạo sự điềm tĩnh và dễ chú tâm nhất.
+
+## Tech Stack (Cấu trúc học thuật)
+
+- **Biên dịch Frontend:** Next.js 15 (App Router chuẩn)
+- **Thiết kế Styling:** Tailwind CSS v4, `typography` class
+- **Typogaphy (Phông chữ):** 
+  - `Playfair Display` (Chuyên biệt cho Tiêu đề trang)
+  - `Noto Serif` (Dùng cho nội dung văn bản Body, tối ưu dấu chuẩn chỉ Tiếng Việt)
+
+## Thiết Kế & UI/UX Đặc Biệt
+
+- **Cấu trúc màu:** Nền giấy kem `#F9F6F0` dịu nhẹ cho mắt độc giả, foreground đen nhạt `#292524`. Những đoạn chú thích Reference trên bài hiển thị xanh Navy với viền vàng Gold.
+- **Tính năng UI:**
+  - Sidebar Danh mục cố định (Table of Contents) bên trái xuất hiện vững chắc ngay từ máy tính bảng (1024px+). Trang bị thanh highlight bám sát theo hoạt động cuộn chuột vào sâu trong văn bản (Observer Tracking).
+  - Tích hợp chuẩn trích dẫn Reference APA với link tham khảo hai chiều trên toàn bài viết.
+
+## Cài đặt cục bộ (Local Development)
+
+Nếu bạn muốn mở mã nguồn và thay đổi hoặc cập nhật giao diện, hãy chạy server phát triển trên máy như sau:
 
 ```bash
+# Đầu tiên: Cài đặt packages dependencies
+npm install
+
+# Khởi chạy dịch vụ Next.js tại cổng :3000
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Mở trình duyệt Web của bạn tại
+# http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Ad Maiorem Dei Gloriam.*
